@@ -8,8 +8,8 @@
 using namespace std;
 
 // Inputs:
-//   rho (length NG)  - charge density on grid (with units consistent with your code)
-//   phi (length NG)  - output potential (will be written)
+//   rho (length NG)  - charge density on grid 
+//   phi (length NG)  - output potential 
 //   NG, dx           - grid size and spacing
 void poisson_fft(const vector<double>& rho, vector<double>& phi, int NG, double dx)
 {
